@@ -1,0 +1,7 @@
+.receipt{position:relative;width:1152px;height:768px;overflow:hidden;background:#fff;color:#13243b;font-family:Arial,Helvetica,sans-serif}
+.background{position:absolute;z-index:0;inset:0;width:1152px;height:768px;object-fit:fill}
+.value{position:absolute;z-index:1;display:block;overflow:hidden;height:25px;color:#172b48;font-size:18px;font-weight:500;line-height:23px;text-overflow:clip;white-space:nowrap}
+.bold{font-weight:700;color:#102c52}
+.small{font-size:15px;line-height:21px}
+.mark{position:absolute;z-index:2;display:block;color:#122b4a;font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:700;line-height:20px}
+.projectCover{position:absolute;z-index:1;left:329px;top:459px;width:510px;height:30px;background:#fff}
